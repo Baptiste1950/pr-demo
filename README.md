@@ -11,3 +11,10 @@ Petit projet de démonstration pour apprendre à ouvrir une Pull Request sur Git
 ```bash
 python3 greet.py TonPrenom
 ```
+
+### Exemple
+
+```bash
+$ python3 greet.py Alice
+Bonjour, Alice ! Bienvenue sur GitHub.
+```
